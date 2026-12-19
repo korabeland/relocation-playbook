@@ -1,6 +1,6 @@
 # Relocation Playbook
 
-Relocation Playbook turns an AI assistant into a chief of staff for an international move.
+Relocation Playbook turns an AI assistant into a chief of staff for an international move. See the [online version](https://korabeland.com/lab/relocation-playbook).
 
 Moving countries means dozens of interdependent moving parts (visas, money, shipping, healthcare, housing, jobs, family logistics), and plans change weekly. The usual result is facts scattered across notes, chats, and spreadsheets, so nobody is sure what is current. This kit gives you and your assistant one shared system that keeps the move straight, and it is designed so that only one person has to be the hands-on user while the rest of the household stays in the loop.
 
