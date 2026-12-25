@@ -40,7 +40,7 @@ What it is not: an app, an autopilot, or legal or tax advice for any particular 
 | Part | What it does |
 |---|---|
 | `AGENTS.md` | The operating contract: reading order, what the assistant may do alone, what needs your approval, and which file has which writer. |
-| `CLAUDE.md` | Optional one-line router for assistants that look for that filename. |
+| `CLAUDE.md` | One line that loads `AGENTS.md` into Claude at the start of a session. Claude Code users should keep it. |
 | `PLAN.md` | Prompts for your strategy: situation, constraints, phases, triggers, and weekly rhythm. |
 | `BACKLOG.md` | A quick-capture inbox, empty. |
 | `state/` | Small structured records: facts with provenance, deadlines, open decisions, a research queue, contingency prompts, and a cached task board. |
