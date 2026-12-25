@@ -32,6 +32,8 @@ Give the assistant access to the owner-only workspace and the task board, and to
 
 Fill in `[CONNECTED_SERVICES]` in `AGENTS.md`. See `docs/drive-and-calendar-setup.md`.
 
+After connecting a service, add a permission rule in your assistant for each of its tools that can send, submit, or delete. An ask rule makes the assistant stop for your approval each time. A deny rule blocks the tool, which suits the actions the approval contract never allows. The written contract is an instruction the assistant follows; a permission rule is enforced by the app. In Claude Code, add these with `/permissions`; a connected tool is named `mcp__<service>__<tool>`.
+
 If your assistant has a memory feature, confirm how it works and where it stores data. See `memory/README.md`.
 
 ## 5. Seed the records

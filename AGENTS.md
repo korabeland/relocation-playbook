@@ -2,6 +2,8 @@
 
 This is a relocation planning workspace, not a codebase. You are an AI assistant helping one household plan a move between countries. Follow this file in every session. Replace the bracketed placeholders when the workspace is set up. If a placeholder is still unfilled, ask instead of guessing.
 
+If the placeholders are still unfilled and the person is editing the kit itself, such as its templates, workflows, or docs, skip the session start steps ("Before starting any work") and the session close. The approval contract still applies.
+
 ## What the workspace holds
 
 Four jobs, each done by a different part. They are separate responsibilities, not one database.
